@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Nandini Shukla Portfolio Website">
+
+    <meta name="keywords"
+        content="Nandini Shukla, Portfolio, Web Developer, Frontend Developer, JavaScript Developer">
+
+    <meta name="author"
+        content="Nandini Shukla">
+
+    <title>
+        Nandini Shukla | Portfolio
+    </title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+</head>
+
+<body>
+
+    <!-- ================= LOADER ================= -->
+
+    <div id="loader">
+
+        <div class="loader-circle"></div>
+
+        <h2>
+            Loading Portfolio...
+        </h2>
+
+    </div>
+
+    <!-- ================= PROGRESS BAR ================= -->
+
+    <div id="progressBar"></div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">
+                Nandini
+            </h2>
+
+            <!-- MOBILE MENU BUTTON -->
+
+            <button id="menuBtn"
+                class="menu-btn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <!-- NAV LINKS -->
+
+            <ul class="nav-links"
+                id="navLinks">
+
+                <li>
+                    <a href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#skills">
+                        Skills
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#learning">
+                        Learning
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#projects">
+                        Projects
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#certifications">
+                        Certifications
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- THEME BUTTON -->
+
+            <button id="themeToggle"
+                class="theme-btn">
+
+                ☀️
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home"
+        class="hero">
+
+        <div class="hero-content">
+
+            <!-- HERO TEXT -->
+
+            <div class="hero-text"
+                data-aos="fade-right">
+
+                <p class="intro">
+
+                    Hello, I'm
+
+                </p>
+
+                <h1>
+
+                    Nandini Shukla
+
+                </h1>
+
+                <h2 id="typing"></h2>
+
+                <p class="hero-desc">
+
+                    Passionate BCA student focused on
+                    building modern, responsive,
+                    and interactive web applications
+                    with clean UI and excellent
+                    user experience.
+
+                </p>
+
+                <!-- SOCIAL ICONS -->
+
+                <div class="social-icons">
+
+                    <a href="https://github.com/nandinishukla19"
+                        target="_blank">
+
+                        <i class="fab fa-github"></i>
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/nandini-shukla-b5aa86324"
+                        target="_blank">
+
+                        <i class="fab fa-linkedin"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- HERO IMAGE -->
+
+            <div class="hero-image"
+                data-aos="fade-left">
+
+                <img src="profile.png"
+                    alt="Nandini Shukla">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about"
+        class="section"
+        data-aos="fade-up">
+
+        <h2 class="section-title">
+
+            About Me
+
+        </h2>
+
+        <div class="card about-card">
+
+            <p>
+
+                I am a passionate BCA student with
+                strong interest in web development,
+                frontend technologies, programming,
+                and UI/UX design.
+
+                I enjoy building responsive and
+                interactive applications while
+                continuously improving my coding,
+                problem-solving, and design skills.
+
+            </p>
+
+            <div class="about-stats">
+
+                <div class="stat-card">
+
+                    <h3>3+</h3>
+
+                    <p>Projects Created</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>6+</h3>
+
+                    <p>Programming Languages Learned</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>5+</h3>
+
+                    <p>Certifications Completed</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills"
+        class="section"
+        data-aos="fade-up">
+
+        <h2 class="section-title">
+
+            Skills
+
+        </h2>
+
+        <div class="projects-grid">
+
+            <!-- TECHNICAL SKILLS -->
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        Technical Skills
+                    </h3>
+
+                    <p>
+
+                        Strong foundation in frontend
+                        development, programming,
+                        responsive design,
+                        and software development concepts.
+
+                    </p>
+
+                    <div class="deployment-badges">
+
+                        <span>HTML5</span>
+
+                        <span>CSS3</span>
+
+                        <span>JavaScript</span>
+
+                        <span>Python</span>
+
+                        <span>C Programming</span>
+
+                        <span>C++ Programming</span>
+
+                        <span>SQL Database</span>
+
+                        <span>Responsive Web Design</span>
+
+                        <span>Software Engineering</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- TOOLS -->
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        Tools & Platforms
+                    </h3>
+
+                    <p>
+
+                        Experienced with development
+                        tools, version control,
+                        designing platforms,
+                        and coding environments.
+
+                    </p>
+
+                    <div class="deployment-badges">
+
+                        <span>Git</span>
+
+                        <span>GitHub</span>
+
+                        <span>VS Code</span>
+
+                        <span>Canva</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SOFT SKILLS -->
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        Soft Skills
+                    </h3>
+
+                    <p>
+
+                        Strong communication,
+                        teamwork,
+                        leadership,
+                        and problem-solving abilities
+                        with creative thinking.
+
+                    </p>
+
+                    <div class="deployment-badges">
+
+                        <span>Communication Skills</span>
+
+                        <span>Problem Solving</span>
+
+                        <span>Leadership</span>
+
+                        <span>Creativity</span>
+
+                        <span>Teamwork</span>
+
+                        <span>Time Management</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CURRENTLY LEARNING ================= -->
+
+    <section id="learning"
+        class="section"
+        data-aos="fade-up">
+
+        <h2 class="section-title">
+
+            Currently Learning
+
+        </h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        Advanced JavaScript
+                    </h3>
+
+                    <p>
+                        Improving DOM manipulation,
+                        API handling, ES6 concepts,
+                        asynchronous JavaScript,
+                        and advanced frontend logic.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        React.js Development
+                    </h3>
+
+                    <p>
+                        Learning component-based
+                        frontend development,
+                        hooks, routing,
+                        and modern React workflows.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        Backend Development
+                    </h3>
+
+                    <p>
+                        Exploring Node.js,
+                        Express.js, databases,
+                        authentication,
+                        and full-stack development.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects"
+        class="section"
+        data-aos="fade-up">
+
+        <h2 class="section-title">
+
+            Projects
+
+        </h2>
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active"
+                data-filter="all">
+
+                All
+
+            </button>
+
+            <button class="filter-btn"
+                data-filter="web">
+
+                Web Apps
+
+            </button>
+
+            <button class="filter-btn"
+                data-filter="javascript">
+
+                JavaScript
+
+            </button>
+
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- PROJECT 1 -->
+
+            <div class="project-card"
+                data-category="web">
+
+                <div class="project-content">
+
+                    <h3>
+                        Student Management System
+                    </h3>
+
+                    <p>
+
+                        CRUD-based web application
+                        with login authentication,
+                        localStorage support,
+                        responsive dashboard UI,
+                        and student data management.
+
+                    </p>
+
+                    <div class="deployment-badges">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://nandinishukla19.github.io/student-management/"
+                            target="_blank"
+                            class="project-btn">
+
+                            Live Demo
+
+                        </a>
+
+                        <a href="https://github.com/nandinishukla19/student-management"
+                            target="_blank"
+                            class="github-btn">
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card"
+                data-category="javascript">
+
+                <div class="project-content">
+
+                    <h3>
+                        Recipe Finder Application
+                    </h3>
+
+                    <p>
+
+                        Recipe search application
+                        using API integration
+                        with responsive design,
+                        clean UI,
+                        and dynamic recipe results.
+
+                    </p>
+
+                    <div class="deployment-badges">
+
+                        <span>API</span>
+                        <span>JavaScript</span>
+                        <span>Responsive UI</span>
+
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://nandinishukla19.github.io/recipe-app/"
+                            target="_blank"
+                            class="project-btn">
+
+                            Live Demo
+
+                        </a>
+
+                        <a href="https://github.com/nandinishukla19/recipe-app"
+                            target="_blank"
+                            class="github-btn">
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PROJECT 3 -->
+
+            <div class="project-card"
+                data-category="web">
+
+                <div class="project-content">
+
+                    <h3>
+                        Resume Builder Website
+                    </h3>
+
+                    <p>
+
+                        Interactive resume builder
+                        website with modern UI,
+                        downloadable resume feature,
+                        responsive design,
+                        and customizable resume sections.
+
+                    </p>
+
+                    <div class="deployment-badges">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://nandinishukla19.github.io/resumebuilderproject/"
+                            target="_blank"
+                            class="project-btn">
+
+                            Live Demo
+
+                        </a>
+
+                        <a href="https://github.com/nandinishukla19/resumebuilderproject"
+                            target="_blank"
+                            class="github-btn">
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+
+    <section id="certifications"
+        class="section"
+        data-aos="fade-up">
+
+        <h2 class="section-title">
+
+            Certifications
+
+        </h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        C Programming Certification
+                    </h3>
+
+                    <p>
+
+                        Successfully completed
+                        certification focused on
+                        C programming fundamentals,
+                        problem-solving,
+                        loops, arrays,
+                        functions, and logic building.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        C++ Programming Certification
+                    </h3>
+
+                    <p>
+
+                        Learned object-oriented
+                        programming concepts,
+                        classes, inheritance,
+                        polymorphism,
+                        and advanced C++ concepts.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        Software Engineering Certification
+                    </h3>
+
+                    <p>
+
+                        Gained knowledge about
+                        software development lifecycle,
+                        requirement analysis,
+                        testing methodologies,
+                        and project management concepts.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        HTML5 Certification
+                    </h3>
+
+                    <p>
+
+                        Learned semantic HTML,
+                        forms, accessibility,
+                        webpage structure,
+                        and modern website development fundamentals.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        CSS3 Certification
+                    </h3>
+
+                    <p>
+
+                        Gained expertise in
+                        responsive layouts,
+                        flexbox, grid,
+                        animations,
+                        transitions,
+                        and modern UI styling.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        JavaScript Certification
+                    </h3>
+
+                    <p>
+
+                        Learned DOM manipulation,
+                        ES6 concepts,
+                        events,
+                        functions,
+                        asynchronous JavaScript,
+                        and frontend interactivity.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        Python Programming Certification
+                    </h3>
+
+                    <p>
+
+                        Developed understanding of
+                        Python fundamentals,
+                        data structures,
+                        functions,
+                        file handling,
+                        and problem-solving techniques.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-content">
+
+                    <h3>
+                        SQL Database Certification
+                    </h3>
+
+                    <p>
+
+                        Learned database concepts,
+                        SQL queries,
+                        joins,
+                        normalization,
+                        and relational database management systems.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact"
+        class="section"
+        data-aos="fade-up">
+
+        <h2 class="section-title">
+
+            Contact Me
+
+        </h2>
+
+        <div class="contact-card">
+
+            <p>
+
+                Feel free to connect with me
+                for collaborations,
+                internships,
+                or project opportunities.
+
+            </p>
+
+            <div class="contact-info">
+
+                <p>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    nandini.2431063@gmail.com
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Nandini Shukla.
+            All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- ================= SCROLL TOP BUTTON ================= -->
+
+    <button id="scrollTopBtn">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- ================= AOS JS ================= -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- ================= JS ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
